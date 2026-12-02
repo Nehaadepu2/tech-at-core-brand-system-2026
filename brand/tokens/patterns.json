@@ -1,0 +1,144 @@
+{
+  "$description": "Pattern and graphic-element registry. Generated from design-tokens.md. Rules: brand/elements/patterns/ and brand/elements/graphic-elements/.",
+  "line": {
+    "weight": "about 0.14% of frame width",
+    "ends": "round",
+    "pitch": "about 8x line weight",
+    "status": "measured"
+  },
+  "patterns": {
+    "core-flow-hero": {
+      "file": "brand/patterns/interim/core-flow-hero.svg",
+      "opacity": 1.0,
+      "max-per-layout": 1,
+      "use": [
+        "covers",
+        "title slides",
+        "key visual sections"
+      ],
+      "status": "approved"
+    },
+    "core-flow-ambient": {
+      "file": "brand/patterns/interim/core-flow-ambient.svg",
+      "opacity": [
+        0.1,
+        0.15
+      ],
+      "use": [
+        "slide backgrounds",
+        "document backgrounds",
+        "web page backgrounds"
+      ],
+      "rule": "never behind body text if it reduces contrast",
+      "status": "approved"
+    },
+    "core-split": {
+      "file": "brand/patterns/interim/core-split.svg",
+      "use": [
+        "campaign visuals",
+        "covers",
+        "announcements"
+      ],
+      "status": "approved"
+    },
+    "core-arches": {
+      "file": "brand/patterns/interim/core-arches.svg",
+      "use": [
+        "event backdrops",
+        "social posts",
+        "culture moments"
+      ],
+      "status": "approved"
+    },
+    "core-corner": {
+      "file": "brand/patterns/interim/core-corner.svg",
+      "use": [
+        "framing slides",
+        "cards",
+        "product moments"
+      ],
+      "status": "approved"
+    }
+  },
+  "colourways": {
+    "on-pure-white": {
+      "line": "{color.forest-green}",
+      "opacity": "100% (Hero, supporting) or 10-15% (Ambient)",
+      "status": "measured"
+    },
+    "on-soft-mint": {
+      "line": "{color.forest-green}",
+      "opacity": "10-15%",
+      "status": "measured"
+    },
+    "on-pine-green": {
+      "line": "{color.soft-mint}",
+      "opacity": 0.3,
+      "status": "measured"
+    },
+    "on-forest-green": {
+      "line": "{color.mint-green}",
+      "opacity": 0.3,
+      "status": "measured"
+    },
+    "on-charcoal": {
+      "line": "needs-confirmation",
+      "question": "N-19"
+    }
+  },
+  "graphic-elements": {
+    "max-per-layout": 2,
+    "items": {
+      "mark-full": {
+        "category": "marks",
+        "file": "brand/graphic-elements/interim/ge-mark-full.svg"
+      },
+      "mark-half": {
+        "category": "marks",
+        "file": "brand/graphic-elements/interim/ge-mark-half.svg"
+      },
+      "mark-quarter": {
+        "category": "marks",
+        "file": "brand/graphic-elements/interim/ge-mark-quarter.svg"
+      },
+      "bullet": {
+        "category": "marks",
+        "file": "brand/graphic-elements/interim/ge-bullet.svg"
+      },
+      "bracket-frame": {
+        "category": "framing",
+        "file": "brand/graphic-elements/interim/ge-bracket-frame.svg"
+      },
+      "corner-accent": {
+        "category": "framing",
+        "file": "brand/graphic-elements/interim/ge-corner-accent.svg"
+      },
+      "number-holder": {
+        "category": "framing",
+        "file": "brand/graphic-elements/interim/ge-number-holder.svg"
+      },
+      "pill-frame": {
+        "category": "framing",
+        "file": "brand/graphic-elements/interim/ge-pill-frame.svg"
+      },
+      "badge-seal": {
+        "category": "accents",
+        "file": "brand/graphic-elements/interim/ge-badge-seal.svg"
+      },
+      "border-strip": {
+        "category": "lines",
+        "file": "brand/graphic-elements/interim/ge-border-strip.svg"
+      },
+      "underline": {
+        "category": "lines",
+        "file": "brand/graphic-elements/interim/ge-underline.svg"
+      },
+      "wave-strip": {
+        "category": "lines",
+        "file": "brand/graphic-elements/interim/ge-wave-strip.svg"
+      }
+    },
+    "status": "approved",
+    "files-status": "interim, extracted from VIG (N-18)"
+  }
+}

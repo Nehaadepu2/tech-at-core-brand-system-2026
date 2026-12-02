@@ -1,0 +1,42 @@
+{
+  "$description": "Logo tokens. Generated from design-tokens.md section 9. Files: brand/logos/.",
+  "logomark": {
+    "clearspace": "1/3 of logomark width",
+    "min-print-mm": 10,
+    "min-digital-px": 45,
+    "aspect": 0.822,
+    "status": "approved",
+    "aspect-status": "measured"
+  },
+  "horizontal": {
+    "clearspace": "1/2 of logomark height (X)",
+    "min-print-mm": 10,
+    "min-digital-px": 120,
+    "aspect": 6.53,
+    "status": "approved",
+    "min-print-status": "needs-confirmation",
+    "question": "N-02",
+    "aspect-status": "measured"
+  },
+  "colors": {
+    "full-colour": {
+      "t": "{color.pine-green}",
+      "c": "{color.forest-green}",
+      "wordmark": "{color.forest-green}",
+      "use-on": [
+        "pure-white",
+        "soft-mint",
+        "warm-off-white"
+      ]
+    },
+    "white": {
+      "all": "{color.pure-white}",
+      "use-on": [
+        "forest-green",
+        "pine-green",
+        "charcoal",
+        "dark photography"
+      ]
+    }
+  }
+}

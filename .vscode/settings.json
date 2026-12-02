@@ -1,0 +1,8 @@
+{
+  "github.copilot.chat.codeGeneration.useInstructionFiles": true,
+  "chat.promptFiles": true,
+  "files.associations": { "*.instructions.md": "markdown", "*.prompt.md": "markdown" },
+  "markdown.validate.enabled": true,
+  "files.exclude": { "**/__pycache__": true },
+  "search.exclude": { "brand/_archive/**": true }
+}

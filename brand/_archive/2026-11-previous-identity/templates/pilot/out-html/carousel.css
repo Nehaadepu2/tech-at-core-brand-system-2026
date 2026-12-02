@@ -1,0 +1,36 @@
+
+@import url("../../html/tokens.css");
+@import url("../../html/fonts.css");
+@page { size: 1080px 1350px; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: var(--tac-font-body); -webkit-print-color-adjust: exact; print-color-adjust: exact; background: #777; }
+.page { position: relative; width: 1080px; height: 1350px; overflow: hidden; background: var(--tac-canvas); color: var(--tac-pine-teal);
+  break-after: page; page-break-after: always; }
+.page.dark { background: var(--tac-pine-teal); color: var(--tac-white); }
+.eyebrow, .counter, .pilot { position: absolute; top: 72px; font-family: var(--tac-font-display); font-weight: 600; font-size: 24px;
+  letter-spacing: 0.06em; text-transform: uppercase; color: var(--tac-earth-walnut); }
+.dark .eyebrow, .dark .counter, .dark .pilot { color: var(--tac-fresh-mint); }
+.eyebrow { left: 72px; } .counter { right: 72px; } .pilot { right: 72px; top: auto; bottom: 72px; }
+.ph { border: 2px dashed currentColor; display: flex; align-items: center; justify-content: center; text-align: center;
+  font-family: var(--tac-font-display); font-weight: 600; font-size: 24px; letter-spacing: 0.06em; text-transform: uppercase; }
+.logo { position: absolute; left: 72px; bottom: 72px; width: 280px; height: 72px; }
+.cover .ghost { position: absolute; right: -160px; bottom: -380px; font-family: var(--tac-font-display); font-weight: 900; font-size: 1500px;
+  line-height: 1; color: var(--tac-ghost-teal); }
+.cover h1 { position: absolute; left: 72px; top: 260px; width: 920px; font-family: var(--tac-font-display); font-weight: 900; font-size: 110px;
+  line-height: 0.98; text-transform: uppercase; color: var(--tac-fresh-mint); }
+.cover .sub { position: absolute; left: 72px; top: 860px; width: 860px; font-size: 44px; line-height: 1.3; color: var(--tac-white); }
+.statement .text { position: absolute; left: 72px; top: 420px; width: 920px; font-family: var(--tac-font-display); font-weight: 700;
+  font-size: 96px; line-height: 1.08; }
+.point .title { position: absolute; left: 72px; top: 360px; width: 920px; font-family: var(--tac-font-display); font-weight: 700;
+  font-size: 120px; line-height: 1.0; }
+.point .text { position: absolute; left: 72px; top: 560px; width: 880px; font-size: 52px; line-height: 1.35; color: var(--tac-slate); }
+.dark.point .text { color: var(--tac-white); }
+.proof .card { position: absolute; left: 72px; right: 72px; top: 300px; background: var(--tac-white); border-radius: var(--tac-radius-card); padding: 64px; }
+.proof .v { font-family: var(--tac-font-display); font-weight: 700; font-size: 260px; line-height: 1; margin-bottom: 32px; }
+.proof .l { font-size: 52px; line-height: 1.3; color: var(--tac-slate); margin-bottom: 32px; }
+.proof .s { font-family: var(--tac-font-display); font-weight: 600; font-size: 28px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--tac-earth-walnut); }
+.closing .text { position: absolute; left: 72px; top: 380px; width: 920px; font-family: var(--tac-font-display); font-weight: 700; font-size: 96px;
+  line-height: 1.08; color: var(--tac-fresh-mint); }
+.closing .cta { position: absolute; left: 72px; top: 820px; padding: 28px 48px; border-radius: 999px; background: var(--tac-fresh-mint);
+  color: var(--tac-pine-teal); font-family: var(--tac-font-display); font-weight: 600; font-size: 40px; }
+@media screen { .page { margin: 24px auto; } }

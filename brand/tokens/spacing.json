@@ -1,0 +1,51 @@
+{
+  "$description": "Spacing tokens. Generated from design-tokens.md section 5.",
+  "space": {
+    "1": {
+      "$type": "dimension",
+      "$value": "4px"
+    },
+    "2": {
+      "$type": "dimension",
+      "$value": "8px"
+    },
+    "3": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "4": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "5": {
+      "$type": "dimension",
+      "$value": "32px"
+    },
+    "6": {
+      "$type": "dimension",
+      "$value": "48px"
+    },
+    "7": {
+      "$type": "dimension",
+      "$value": "64px"
+    },
+    "8": {
+      "$type": "dimension",
+      "$value": "96px"
+    },
+    "9": {
+      "$type": "dimension",
+      "$value": "128px"
+    },
+    "status": "repo"
+  },
+  "print": {
+    "bleed-mm": 3,
+    "safe-small-mm": 5,
+    "safe-large-mm": 12,
+    "gutter-a6-mm": 4,
+    "gutter-a4-mm": 6,
+    "unit-mm": 2,
+    "status": "repo"
+  }
+}

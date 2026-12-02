@@ -1,0 +1,519 @@
+[
+ {
+  "name": "logos/tac-logomark-color",
+  "frame": 6,
+  "rect": [
+   1225,
+   238,
+   1407,
+   456
+  ],
+  "colors": [
+   "#064B32",
+   "#00943C"
+  ],
+  "mode": "inside",
+  "tight": true
+ },
+ {
+  "name": "logos/tac-logomark-white",
+  "frame": 6,
+  "rect": [
+   1604,
+   234,
+   1786,
+   452
+  ],
+  "colors": [
+   "#FFFFFF"
+  ],
+  "mode": "inside",
+  "tight": true
+ },
+ {
+  "name": "logos/tac-logomark-tile-forest",
+  "frame": 6,
+  "rect": [
+   1534,
+   186,
+   1856,
+   508
+  ],
+  "colors": [
+   "#00943C",
+   "#FFFFFF"
+  ],
+  "mode": "inside",
+  "tight": true
+ },
+ {
+  "name": "logos/tac-logomark-tile-white",
+  "frame": 6,
+  "rect": [
+   1155.5,
+   186.5,
+   1476.5,
+   507.5
+  ],
+  "colors": [
+   "#FFFFFF",
+   "#064B32",
+   "#00943C"
+  ],
+  "mode": "inside",
+  "tight": true
+ },
+ {
+  "name": "logos/tac-logo-horizontal-white",
+  "frame": 7,
+  "rect": [
+   929.5,
+   187.5,
+   1374.5,
+   394.5
+  ],
+  "colors": [
+   "#FFFFFF"
+  ],
+  "mode": "inside",
+  "tight": true
+ },
+ {
+  "name": "logos/tac-logo-horizontal-on-forest",
+  "frame": 7,
+  "rect": [
+   928,
+   186,
+   1376,
+   396
+  ],
+  "colors": [
+   "#00943C",
+   "#FFFFFF"
+  ],
+  "mode": "inside",
+  "tight": true
+ },
+ {
+  "name": "logos/tac-logo-horizontal-tagline-white",
+  "frame": 7,
+  "rect": [
+   1396.5,
+   185.5,
+   1841.5,
+   394.5
+  ],
+  "colors": [
+   "#FFFFFF"
+  ],
+  "mode": "inside",
+  "tight": true
+ },
+ {
+  "name": "logos/tac-logo-horizontal-tagline-on-forest",
+  "frame": 7,
+  "rect": [
+   1395,
+   184,
+   1843,
+   396
+  ],
+  "colors": [
+   "#00943C",
+   "#FFFFFF"
+  ],
+  "mode": "inside",
+  "tight": true
+ },
+ {
+  "name": "logos/tac-logo-horizontal-color",
+  "frame": 7,
+  "rect": [
+   920,
+   610,
+   1275,
+   690
+  ],
+  "colors": [
+   "#064B32",
+   "#00943C"
+  ],
+  "mode": "inside",
+  "tight": true
+ },
+ {
+  "name": "patterns/core-flow-hero",
+  "frame": 19,
+  "rect": [
+   860,
+   0,
+   1920,
+   1080
+  ],
+  "colors": [
+   "#00943C"
+  ],
+  "mode": "intersect",
+  "tight": false
+ },
+ {
+  "name": "patterns/core-flow-ambient",
+  "frame": 20,
+  "rect": [
+   860,
+   0,
+   1920,
+   1080
+  ],
+  "colors": [
+   "#00943C"
+  ],
+  "mode": "intersect",
+  "tight": false
+ },
+ {
+  "name": "patterns/core-split",
+  "frame": 21,
+  "rect": [
+   64,
+   279,
+   600,
+   745
+  ],
+  "colors": [
+   "#00943C"
+  ],
+  "mode": "intersect",
+  "tight": false
+ },
+ {
+  "name": "patterns/core-arches",
+  "frame": 21,
+  "rect": [
+   690,
+   279,
+   1226,
+   745
+  ],
+  "colors": [
+   "#00943C"
+  ],
+  "mode": "intersect",
+  "tight": false
+ },
+ {
+  "name": "patterns/core-corner",
+  "frame": 21,
+  "rect": [
+   1316,
+   279,
+   1856,
+   745
+  ],
+  "colors": [
+   "#00943C"
+  ],
+  "mode": "intersect",
+  "tight": false
+ },
+ {
+  "name": "graphic-elements/ge-mark-full",
+  "frame": 22,
+  "rect": [
+   75,
+   317,
+   348,
+   489
+  ],
+  "colors": [
+   "#000000"
+  ],
+  "mode": "inside",
+  "tight": true
+ },
+ {
+  "name": "graphic-elements/ge-mark-half",
+  "frame": 22,
+  "rect": [
+   435.5,
+   363.0,
+   575.5,
+   443.0
+  ],
+  "colors": [
+   "#000000"
+  ],
+  "mode": "intersect",
+  "tight": false
+ },
+ {
+  "name": "graphic-elements/ge-mark-quarter",
+  "frame": 22,
+  "rect": [
+   757.0,
+   353.0,
+   857.0,
+   453.0
+  ],
+  "colors": [
+   "#000000"
+  ],
+  "mode": "intersect",
+  "tight": false
+ },
+ {
+  "name": "graphic-elements/ge-bracket-frame",
+  "frame": 22,
+  "rect": [
+   980,
+   317,
+   1253,
+   489
+  ],
+  "colors": [
+   "#000000"
+  ],
+  "mode": "inside",
+  "tight": true
+ },
+ {
+  "name": "graphic-elements/ge-badge-seal",
+  "frame": 22,
+  "rect": [
+   1281,
+   317,
+   1554,
+   489
+  ],
+  "colors": [
+   "#000000"
+  ],
+  "mode": "inside",
+  "tight": true
+ },
+ {
+  "name": "graphic-elements/ge-corner-accent",
+  "frame": 22,
+  "rect": [
+   1644.5,
+   336.0,
+   1778.5,
+   470.0
+  ],
+  "colors": [
+   "#000000"
+  ],
+  "mode": "intersect",
+  "tight": false
+ },
+ {
+  "name": "graphic-elements/ge-border-strip",
+  "frame": 22,
+  "rect": [
+   80.0,
+   693.0,
+   328.0,
+   724.0
+  ],
+  "colors": [
+   "#000000"
+  ],
+  "mode": "intersect",
+  "tight": false
+ },
+ {
+  "name": "graphic-elements/ge-number-holder",
+  "frame": 22,
+  "rect": [
+   376,
+   623,
+   650,
+   795
+  ],
+  "colors": [
+   "#000000"
+  ],
+  "mode": "inside",
+  "tight": true
+ },
+ {
+  "name": "graphic-elements/ge-pill-frame",
+  "frame": 22,
+  "rect": [
+   678,
+   623,
+   952,
+   795
+  ],
+  "colors": [
+   "#000000"
+  ],
+  "mode": "inside",
+  "tight": true
+ },
+ {
+  "name": "graphic-elements/ge-underline",
+  "frame": 22,
+  "rect": [
+   980,
+   623,
+   1253,
+   795
+  ],
+  "colors": [
+   "#000000"
+  ],
+  "mode": "inside",
+  "tight": true
+ },
+ {
+  "name": "graphic-elements/ge-wave-strip",
+  "frame": 22,
+  "rect": [
+   1301.0,
+   698.0,
+   1519.0,
+   719.8
+  ],
+  "colors": [
+   "#000000"
+  ],
+  "mode": "intersect",
+  "tight": false
+ },
+ {
+  "name": "graphic-elements/ge-bullet",
+  "frame": 22,
+  "rect": [
+   1582,
+   623,
+   1856,
+   795
+  ],
+  "colors": [
+   "#000000"
+  ],
+  "mode": "inside",
+  "tight": true
+ },
+ {
+  "name": "icons/vig-icon-home",
+  "frame": 17,
+  "rect": [
+   640,
+   505,
+   745,
+   615
+  ],
+  "colors": [
+   "#1E1C1A"
+  ],
+  "mode": "inside",
+  "tight": true
+ },
+ {
+  "name": "icons/vig-icon-search",
+  "frame": 17,
+  "rect": [
+   790,
+   505,
+   895,
+   615
+  ],
+  "colors": [
+   "#1E1C1A"
+  ],
+  "mode": "inside",
+  "tight": true
+ },
+ {
+  "name": "icons/vig-icon-location",
+  "frame": 17,
+  "rect": [
+   945,
+   505,
+   1040,
+   615
+  ],
+  "colors": [
+   "#1E1C1A"
+  ],
+  "mode": "inside",
+  "tight": true
+ },
+ {
+  "name": "icons/vig-icon-leaf",
+  "frame": 17,
+  "rect": [
+   1085,
+   505,
+   1200,
+   615
+  ],
+  "colors": [
+   "#1E1C1A"
+  ],
+  "mode": "inside",
+  "tight": true
+ },
+ {
+  "name": "icons/vig-icon-mail",
+  "frame": 17,
+  "rect": [
+   1240,
+   505,
+   1345,
+   615
+  ],
+  "colors": [
+   "#1E1C1A"
+  ],
+  "mode": "inside",
+  "tight": true
+ },
+ {
+  "name": "icons/vig-icon-phone",
+  "frame": 17,
+  "rect": [
+   1395,
+   505,
+   1495,
+   615
+  ],
+  "colors": [
+   "#1E1C1A"
+  ],
+  "mode": "inside",
+  "tight": true
+ },
+ {
+  "name": "icons/vig-icon-music",
+  "frame": 17,
+  "rect": [
+   1540,
+   505,
+   1640,
+   615
+  ],
+  "colors": [
+   "#1E1C1A"
+  ],
+  "mode": "inside",
+  "tight": true
+ },
+ {
+  "name": "icons/vig-icon-cursor",
+  "frame": 17,
+  "rect": [
+   1700,
+   505,
+   1800,
+   615
+  ],
+  "colors": [
+   "#1E1C1A"
+  ],
+  "mode": "inside",
+  "tight": true
+ }
+]

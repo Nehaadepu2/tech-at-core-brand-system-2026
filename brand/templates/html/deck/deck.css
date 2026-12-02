@@ -1,0 +1,113 @@
+/* Slide templates S-01..S-14 for 1920 x 1080 decks, 2026-12 identity.
+ * Values from brand/foundation/design-tokens.md (via tokens.css) and
+ * brand/foundation/layout-patterns.md section 2 (frame measured from the VIG). */
+@import url("../tokens.css");
+@import url("../fonts.css");
+
+@page { size: 1920px 1080px; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #777; }
+body { font-family: var(--tac-font-body); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+.slide {
+  position: relative; width: 1920px; height: 1080px; overflow: hidden;
+  background: var(--tac-pure-white); color: var(--tac-charcoal);
+  page-break-after: always; break-after: page;
+}
+.slide.dark { background: var(--tac-pine-green); color: var(--tac-pure-white); }
+.slide.brand { background: var(--tac-forest-green); color: var(--tac-pure-white); }
+.slide.soft { background: var(--tac-soft-mint); }
+.slide.neutral { background: var(--tac-charcoal); color: var(--tac-pure-white); }
+
+/* frame: 64 px margins, eyebrow top 64, title top ~145, footer top 988 */
+.eyebrow { position: absolute; left: 64px; top: 64px; font-family: var(--tac-font-display); font-weight: 600;
+  font-size: 16px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--tac-charcoal); }
+.dark .eyebrow, .brand .eyebrow, .neutral .eyebrow { color: var(--tac-soft-mint); }
+.title { position: absolute; left: 64px; top: 145px; width: 1100px; font-family: var(--tac-font-display);
+  font-weight: 700; font-size: 54px; line-height: 1.05; color: var(--tac-charcoal); }
+.body { font-size: 24px; line-height: 1.5; color: var(--tac-charcoal); }
+.footer { position: absolute; left: 64px; right: 64px; top: 988px; display: flex; justify-content: space-between; align-items: baseline;
+  font-size: 20px; color: var(--tac-charcoal); }
+.footer span:last-child { font-size: 24px; }
+.footer b { font-weight: 600; }
+.dark .footer, .brand .footer, .neutral .footer { color: var(--tac-soft-mint); }
+.pilot { position: absolute; right: 64px; top: 64px; font-family: var(--tac-font-display); font-weight: 600; font-size: 16px;
+  letter-spacing: 0.04em; text-transform: uppercase; color: var(--tac-graphite-grey); }
+.dark .pilot, .brand .pilot, .neutral .pilot { color: var(--tac-soft-mint); }
+
+/* placeholders for content that must come from proof/ or real files */
+.ph { border: 2px dashed currentColor; display: flex; align-items: center; justify-content: center;
+  font-family: var(--tac-font-display); font-weight: 600; font-size: 16px; letter-spacing: 0.04em; text-transform: uppercase; opacity: 0.85; text-align: center; }
+
+/* official pattern artwork, recoloured per approved colourways (brand/elements/patterns/pattern-system.md 7) */
+svg.pattern { position: absolute; pointer-events: none; }
+svg.pattern path { fill: currentColor; }
+.hero-dark { right: -260px; top: 90px; width: 980px; height: 870px; color: var(--tac-soft-mint); opacity: var(--tac-opacity-pattern-on-dark); }
+.hero-brand { right: -200px; top: 90px; width: 980px; height: 870px; color: var(--tac-mint-green); opacity: var(--tac-opacity-pattern-on-dark); }
+.hero-light { right: -120px; top: -60px; width: 1060px; height: 1200px; color: var(--tac-forest-green); }
+
+/* S-01 cover (Charcoal like the VIG cover; two-tone mega title, accent Forest Green 3.87:1 at display size) */
+.s01 .logo { position: absolute; left: 64px; top: 64px; width: 300px; height: auto; }
+.s01 h1 { position: absolute; left: 64px; top: 220px; width: 1120px; font-family: var(--tac-font-display); font-weight: 800;
+  font-size: 160px; line-height: 0.92; letter-spacing: -0.02em; text-transform: uppercase; color: var(--tac-soft-mint); }
+.s01 h1 em { font-style: normal; color: var(--tac-forest-green); }
+.s01 .sub { position: absolute; left: 64px; top: 820px; width: 1100px; font-size: 24px; line-height: 1.4; color: var(--tac-pure-white); }
+
+/* S-05 statement */
+.s05 .statement { position: absolute; left: 64px; top: 360px; width: 1560px; font-family: var(--tac-font-display);
+  font-weight: 800; font-size: 72px; line-height: 1.05; color: var(--tac-charcoal); }
+
+/* S-04 text + visual */
+.s04 .left { position: absolute; left: 64px; top: 330px; width: 820px; }
+.s04 .card { position: absolute; left: 976px; top: 145px; width: 880px; height: 780px; background: var(--tac-soft-mint);
+  border-radius: var(--tac-radius-card); padding: 56px 64px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+
+/* diagram nodes (brand/foundation/diagrams.md section 3) */
+.node { border-radius: var(--tac-radius-frame); padding: 16px 28px; font-family: var(--tac-font-display); font-weight: 600;
+  font-size: 24px; text-align: center; min-width: 220px; }
+.node.ext { background: var(--tac-pure-white); color: var(--tac-charcoal); border: 1.5px solid var(--tac-border); }
+.node.scope { background: var(--tac-pine-green); color: var(--tac-pure-white); }
+.node.gov { background: var(--tac-charcoal); color: var(--tac-pure-white); font-size: 20px; min-width: 0; padding: 12px 18px; }
+.gates { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; padding: 20px; border-radius: var(--tac-radius-frame);
+  background: var(--tac-pure-white); }
+.gates-label { font-family: var(--tac-font-display); font-weight: 600; font-size: 16px; letter-spacing: 0.04em; text-transform: uppercase;
+  color: var(--tac-charcoal); width: 100%; text-align: center; margin-bottom: 4px; }
+.arrow { width: 2px; height: 44px; background: var(--tac-charcoal); position: relative; margin: 6px 0 14px; }
+.arrow::after { content: ""; position: absolute; left: -5px; bottom: -10px; border-left: 6px solid transparent; border-right: 6px solid transparent;
+  border-top: 10px solid var(--tac-charcoal); }
+
+/* S-07 three pillars */
+.s07 .cards { position: absolute; left: 64px; right: 64px; top: 400px; display: flex; gap: 32px; }
+.s07 .pcard { flex: 1; background: var(--tac-soft-mint); border-radius: var(--tac-radius-card); padding: 40px; height: 480px; }
+.icon-circle { width: 64px; height: 64px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 32px;
+  background: var(--tac-pure-white); }
+.icon-circle svg { width: 32px; height: 32px; stroke: var(--tac-charcoal); fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.h3 { font-family: var(--tac-font-display); font-weight: 700; font-size: 28px; line-height: 1.2; color: var(--tac-charcoal); margin-bottom: 16px; }
+.body-sm { font-size: 20px; line-height: 1.5; color: var(--tac-charcoal); }
+
+/* S-08 case study */
+.s08 .left { position: absolute; left: 64px; top: 330px; width: 960px; display: flex; flex-direction: column; gap: 32px; }
+.s08 .media { position: absolute; left: 1120px; top: 145px; width: 736px; height: 410px; border-radius: var(--tac-radius-frame);
+  color: var(--tac-graphite-grey); background: var(--tac-soft-mint); }
+.stat { position: absolute; left: 1120px; top: 588px; width: 736px; background: var(--tac-soft-mint); border-radius: var(--tac-radius-card); padding: 32px; }
+.stat .v { font-family: var(--tac-font-display); font-weight: 700; font-size: 96px; line-height: 1; color: var(--tac-forest-green); margin-bottom: 12px; }
+.stat .src { font-family: var(--tac-font-display); font-weight: 600; font-size: 16px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--tac-graphite-grey); margin-top: 16px; }
+
+/* S-09 process */
+.s09 .steps { position: absolute; left: 64px; right: 64px; top: 420px; display: flex; }
+.s09 .line { position: absolute; left: 88px; right: 88px; top: 444px; height: 2px; background: var(--tac-charcoal); }
+.s09 .step { flex: 1; padding-right: 48px; }
+.num { width: 48px; height: 48px; border-radius: 50%; background: var(--tac-forest-green); color: var(--tac-pure-white); display: flex;
+  align-items: center; justify-content: center; font-family: var(--tac-font-display); font-weight: 700; font-size: 22px; margin-bottom: 32px; position: relative; }
+.step .lbl { font-family: var(--tac-font-display); font-weight: 600; font-size: 16px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--tac-graphite-grey); margin-bottom: 12px; }
+
+/* S-12 closing (Forest Green brand field) */
+.s12 .logo { position: absolute; left: 64px; top: 300px; width: 640px; height: auto; }
+.s12 .contact { position: absolute; left: 64px; top: 600px; }
+.s12 .name { font-family: var(--tac-font-display); font-weight: 700; font-size: 36px; color: var(--tac-pure-white); margin-bottom: 12px; }
+.s12 .line2 { font-family: var(--tac-font-display); font-weight: 700; font-size: 24px; color: var(--tac-soft-mint); }
+.s12 .qr { position: absolute; left: 1100px; top: 300px; width: 260px; height: 260px; background: var(--tac-pure-white); border-radius: var(--tac-radius-frame);
+  color: var(--tac-pine-green); }
+.s12 .qrlabel { position: absolute; left: 1100px; top: 580px; width: 260px; text-align: center; font-family: var(--tac-font-display); font-weight: 700; font-size: 24px; color: var(--tac-pure-white); }
+
+@media screen { .slide { margin: 24px auto; box-shadow: 0 0 0 1px #0002; } }

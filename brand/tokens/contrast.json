@@ -1,0 +1,32 @@
+{
+  "$description": "WCAG 2.x contrast ratios, text colour first. Generated from design-tokens.md section 3.",
+  "aa_body": 4.5,
+  "aa_large": 3.0,
+  "pairs": {
+    "charcoal/pure-white": 15.33,
+    "charcoal/soft-mint": 14.61,
+    "charcoal/warm-off-white": 13.62,
+    "charcoal/mint-green": 9.63,
+    "charcoal/forest-green": 3.87,
+    "pine-green/pure-white": 10.19,
+    "pine-green/soft-mint": 9.71,
+    "pine-green/warm-off-white": 9.06,
+    "pine-green/mint-green": 6.4,
+    "soft-mint/pine-green": 9.71,
+    "soft-mint/charcoal": 14.61,
+    "soft-mint/forest-green": 3.78,
+    "pure-white/pine-green": 10.19,
+    "pure-white/charcoal": 15.33,
+    "pure-white/forest-green": 3.96,
+    "pure-white/graphite-grey": 5.57,
+    "mint-green/pine-green": 6.4,
+    "mint-green/charcoal": 9.63,
+    "mint-green/pure-white": 1.59,
+    "forest-green/pure-white": 3.96,
+    "forest-green/soft-mint": 3.78,
+    "forest-green/warm-off-white": 3.52,
+    "graphite-grey/pure-white": 5.57,
+    "graphite-grey/soft-mint": 5.31,
+    "graphite-grey/warm-off-white": 4.95
+  }
+}

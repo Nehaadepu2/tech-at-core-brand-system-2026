@@ -1,0 +1,66 @@
+/* GENERATED FILE. Do not edit.
+ * Source: brand/foundation/design-tokens.md section 10 (decision D-M10).
+ * Regenerate: python3 brand/templates/html/build_tokens.py
+ */
+:root {
+  /* brand palette  [VIG] */
+  --tac-forest-green: #00943C;
+  --tac-pine-green: #064B32;
+  --tac-mint-green: #4EE796;
+  --tac-soft-mint: #E9FFEF;
+  --tac-pure-white: #FFFFFF;
+  --tac-warm-off-white: #F4F1EE;
+  --tac-charcoal: #252525;
+  --tac-graphite-grey: #686868;
+  /* roles  [Repo] */
+  --tac-surface-page: var(--tac-pure-white);
+  --tac-surface-page-soft: var(--tac-soft-mint);
+  --tac-surface-page-warm: var(--tac-warm-off-white);
+  --tac-surface-brand: var(--tac-forest-green);
+  --tac-surface-inverse: var(--tac-pine-green);
+  --tac-surface-neutral-dark: var(--tac-charcoal);
+  --tac-text-display: var(--tac-charcoal);
+  --tac-text-display-accent: var(--tac-forest-green);
+  --tac-text-heading: var(--tac-charcoal);
+  --tac-text-body: var(--tac-charcoal);
+  --tac-text-muted: var(--tac-graphite-grey);
+  --tac-text-on-dark: var(--tac-pure-white);
+  --tac-text-on-dark-soft: var(--tac-soft-mint);
+  --tac-accent-primary: var(--tac-forest-green);
+  --tac-accent-on-dark: var(--tac-mint-green);
+  --tac-icon-default: var(--tac-charcoal);
+  --tac-border: rgb(104 104 104 / 0.4);
+  --tac-border-on-dark: rgb(233 255 239 / 0.4);
+  /* opacity */
+  --tac-opacity-pattern-hero: 1;
+  --tac-opacity-pattern-ambient: 0.12;
+  --tac-opacity-pattern-on-dark: 0.3;
+  --tac-opacity-rule: 0.4;
+  /* type */
+  --tac-font-display: "Geist", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --tac-font-body: "Manrope", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --tac-font-mono: "Geist Mono", "JetBrains Mono", Menlo, monospace;
+  --tac-type-display: 800 120px/120px var(--tac-font-display);
+  --tac-type-h1: 800 72px/72px var(--tac-font-display);
+  --tac-type-h2: 700 54px/54px var(--tac-font-display);
+  --tac-type-h3: 700 32px/32px var(--tac-font-display);
+  --tac-type-h4: 700 24px/24px var(--tac-font-display);
+  --tac-type-h5: 700 20px/20px var(--tac-font-display);
+  --tac-type-body-lg: 400 20px/27px var(--tac-font-body);
+  --tac-type-body: 400 16px/24px var(--tac-font-body);
+  --tac-type-body-sm: 400 14px/21px var(--tac-font-body);
+  /* shape */
+  --tac-radius-card: 24px;
+  --tac-radius-frame: 16px;
+  --tac-radius-pill: 999px;
+  /* spacing */
+  --tac-space-1: 4px;
+  --tac-space-2: 8px;
+  --tac-space-3: 16px;
+  --tac-space-4: 24px;
+  --tac-space-5: 32px;
+  --tac-space-6: 48px;
+  --tac-space-7: 64px;
+  --tac-space-8: 96px;
+  --tac-space-9: 128px;
+}

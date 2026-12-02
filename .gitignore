@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+# generated pilot outputs (re-render with brand/templates commands)
+brand/templates/pilot/out-*/
+out/

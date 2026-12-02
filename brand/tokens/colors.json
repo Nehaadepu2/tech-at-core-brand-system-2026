@@ -1,0 +1,221 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "$description": "t.a.c colour tokens. Generated from brand/foundation/design-tokens.md. Do not edit.",
+  "color": {
+    "forest-green": {
+      "$type": "color",
+      "$value": "#00943C",
+      "$description": "Primary. Growth, progress, forward-thinking innovation.",
+      "rgb": [
+        0,
+        148,
+        60
+      ],
+      "class": "primary",
+      "status": "approved",
+      "source": "VIG p.6"
+    },
+    "pine-green": {
+      "$type": "color",
+      "$value": "#064B32",
+      "$description": "Primary. Stability, clarity, grounded thinking.",
+      "rgb": [
+        6,
+        75,
+        50
+      ],
+      "class": "primary",
+      "status": "approved",
+      "source": "VIG p.6"
+    },
+    "mint-green": {
+      "$type": "color",
+      "$value": "#4EE796",
+      "$description": "Secondary. Vibrancy and energy; progress, creativity.",
+      "rgb": [
+        78,
+        231,
+        150
+      ],
+      "class": "secondary",
+      "status": "approved",
+      "source": "VIG p.7"
+    },
+    "soft-mint": {
+      "$type": "color",
+      "$value": "#E9FFEF",
+      "$description": "Secondary. Light, calming; clarity and approachability.",
+      "rgb": [
+        233,
+        255,
+        239
+      ],
+      "class": "secondary",
+      "status": "approved",
+      "source": "VIG p.7"
+    },
+    "pure-white": {
+      "$type": "color",
+      "$value": "#FFFFFF",
+      "$description": "Secondary. Clean, open space.",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "class": "secondary",
+      "status": "approved",
+      "source": "VIG p.7"
+    },
+    "warm-off-white": {
+      "$type": "color",
+      "$value": "#F4F1EE",
+      "$description": "Secondary. Clean, open space with warmth.",
+      "rgb": [
+        244,
+        241,
+        238
+      ],
+      "class": "secondary",
+      "status": "approved",
+      "source": "VIG p.7"
+    },
+    "charcoal": {
+      "$type": "color",
+      "$value": "#252525",
+      "$description": "Secondary. Depth and contrast.",
+      "rgb": [
+        37,
+        37,
+        37
+      ],
+      "class": "secondary",
+      "status": "approved",
+      "source": "VIG p.7"
+    },
+    "graphite-grey": {
+      "$type": "color",
+      "$value": "#686868",
+      "$description": "Secondary. Balanced neutral for supporting text, icons and details.",
+      "rgb": [
+        104,
+        104,
+        104
+      ],
+      "class": "secondary",
+      "status": "approved",
+      "source": "VIG p.7"
+    }
+  },
+  "cmyk": {
+    "status": "needs-confirmation",
+    "question": "N-01",
+    "$description": "Not supplied by the VIG. Do not derive."
+  },
+  "role": {
+    "surface-page": {
+      "$type": "color",
+      "$value": "{color.pure-white}",
+      "status": "repo"
+    },
+    "surface-page-soft": {
+      "$type": "color",
+      "$value": "{color.soft-mint}",
+      "status": "repo"
+    },
+    "surface-page-warm": {
+      "$type": "color",
+      "$value": "{color.warm-off-white}",
+      "status": "repo"
+    },
+    "surface-brand": {
+      "$type": "color",
+      "$value": "{color.forest-green}",
+      "status": "repo"
+    },
+    "surface-inverse": {
+      "$type": "color",
+      "$value": "{color.pine-green}",
+      "status": "repo"
+    },
+    "surface-neutral-dark": {
+      "$type": "color",
+      "$value": "{color.charcoal}",
+      "status": "repo"
+    },
+    "text-display": {
+      "$type": "color",
+      "$value": "{color.charcoal}",
+      "status": "repo"
+    },
+    "text-display-accent": {
+      "$type": "color",
+      "$value": "{color.forest-green}",
+      "status": "repo",
+      "$description": "Large text only (3.96:1 on white)."
+    },
+    "text-heading": {
+      "$type": "color",
+      "$value": "{color.charcoal}",
+      "status": "repo"
+    },
+    "text-body": {
+      "$type": "color",
+      "$value": "{color.charcoal}",
+      "status": "repo"
+    },
+    "text-muted": {
+      "$type": "color",
+      "$value": "{color.graphite-grey}",
+      "status": "repo"
+    },
+    "text-on-dark": {
+      "$type": "color",
+      "$value": "{color.pure-white}",
+      "status": "repo"
+    },
+    "text-on-dark-soft": {
+      "$type": "color",
+      "$value": "{color.soft-mint}",
+      "status": "repo"
+    },
+    "accent-primary": {
+      "$type": "color",
+      "$value": "{color.forest-green}",
+      "status": "repo"
+    },
+    "accent-on-dark": {
+      "$type": "color",
+      "$value": "{color.mint-green}",
+      "status": "repo"
+    },
+    "icon-default": {
+      "$type": "color",
+      "$value": "{color.charcoal}",
+      "status": "repo"
+    },
+    "border": {
+      "$type": "color",
+      "$value": "{color.graphite-grey}",
+      "opacity": 0.4,
+      "status": "measured"
+    },
+    "border-on-dark": {
+      "$type": "color",
+      "$value": "{color.soft-mint}",
+      "opacity": 0.4,
+      "status": "measured"
+    }
+  },
+  "not-tokens": {
+    "$description": "Seen in the VIG file but not part of the palette. Never use. See design-tokens.md 1.2.",
+    "values": [
+      "#080809",
+      "#1E1C1A",
+      "#F6FFF8",
+      "#FAFFFB",
+      "#0E3F3A",
+      "#D2D2D2"
+    ]
+  }
+}

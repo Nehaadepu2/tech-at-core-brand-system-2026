@@ -1,0 +1,58 @@
+{
+  "_about": "PILOT content for the D-02 comparison (A-L03 carousel). Not for publishing. Statements only, no claims; proof page is a placeholder.",
+  "meta": {
+    "artifact": "A-L03",
+    "intensity": 3,
+    "title": "Why AI pilots never reach production",
+    "watermark": "PILOT"
+  },
+  "pages": [
+    {
+      "template": "cover",
+      "title": "Why AI pilots never reach *production*",
+      "sub": "Four gates, and how to plan for them"
+    },
+    {
+      "template": "statement",
+      "eyebrow": "The pattern",
+      "text": "The demo works. Production is a different job."
+    },
+    {
+      "template": "point",
+      "eyebrow": "Gate 1 of 4",
+      "title": "Data access",
+      "text": "The pilot used a sample. Production needs real data, with permission."
+    },
+    {
+      "template": "point",
+      "eyebrow": "Gate 2 of 4",
+      "title": "Measured quality",
+      "text": "A demo is judged by eye. Production needs measured quality on every release."
+    },
+    {
+      "template": "point",
+      "dark": true,
+      "eyebrow": "Gate 3 of 4",
+      "title": "Security review",
+      "text": "Pilots skip it. Production cannot. Plan for it in week one."
+    },
+    {
+      "template": "point",
+      "eyebrow": "Gate 4 of 4",
+      "title": "Ownership",
+      "text": "Someone has to run it on day 100, not just ship it on day 1."
+    },
+    {
+      "template": "proof",
+      "eyebrow": "Proof · {sector}",
+      "value": "{n}%",
+      "label": "{what improved, in plain words}",
+      "source": "{CLIENT · YEAR}"
+    },
+    {
+      "template": "closing",
+      "text": "Planning an AI system for production?",
+      "cta": "Follow for the next breakdown"
+    }
+  ]
+}

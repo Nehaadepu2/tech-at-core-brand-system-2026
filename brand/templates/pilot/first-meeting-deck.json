@@ -1,0 +1,130 @@
+{
+  "_about": "PILOT content for the D-02 tool comparison. Not for buyers. Shared by the HTML and PowerPoint generators so both decks carry identical content. Sources noted per slide; {braces} are placeholders for values that must come from proof/ or boilerplates.",
+  "meta": {
+    "artifact": "A-D01",
+    "intensity": 3,
+    "account": "Example GmbH",
+    "footer": "t.a.c x Example GmbH. 2026",
+    "watermark": "PILOT - placeholder content - not for buyers"
+  },
+  "slides": [
+    {
+      "template": "S-01",
+      "source": "deck title (pilot)",
+      "title": "From pilot to *production*",
+      "subtitle": "First conversation · Example GmbH · {date}"
+    },
+    {
+      "template": "S-05",
+      "source": "playbooks/event-attendance.md (the conversation)",
+      "eyebrow": "The shift",
+      "statement": "Most enterprise teams are stuck between pilot and production."
+    },
+    {
+      "template": "S-04",
+      "source": "brand/foundation/diagrams.md DG-7",
+      "eyebrow": "Where it stalls",
+      "title": "Pilots stall at the same four gates",
+      "body": "The demo works. Getting it into production means passing gates that a pilot never had to face.",
+      "diagram": {
+        "type": "DG-7",
+        "stages": [
+          "Demo",
+          "Pilot",
+          "Production"
+        ],
+        "gates": [
+          "Data access",
+          "Measured quality",
+          "Security review",
+          "Ownership"
+        ]
+      }
+    },
+    {
+      "template": "S-07",
+      "source": "context.md (three things we lean on)",
+      "eyebrow": "How we get you there",
+      "title": "Three things we lean on",
+      "cards": [
+        {
+          "icon": "build",
+          "title": "We consult and we build",
+          "body": "The same team runs discovery, scopes the work, and ships code that runs in production."
+        },
+        {
+          "icon": "ai",
+          "title": "AI-native from day one",
+          "body": "Not a services firm that added an AI page. AI is in the loop by default."
+        },
+        {
+          "icon": "shield",
+          "title": "Enterprise-safe",
+          "body": "Procurement, security reviews and data protection are familiar ground. Compliance teams are not a surprise."
+        }
+      ]
+    },
+    {
+      "template": "S-08",
+      "source": "proof/case-studies/{client}.md (placeholder until proof exists)",
+      "eyebrow": "Proof · {sector}",
+      "title": "{Outcome headline from the case study}",
+      "sections": [
+        {
+          "title": "Challenge",
+          "body": "{One or two lines from the case study}"
+        },
+        {
+          "title": "What we built",
+          "body": "{One or two lines from the case study}"
+        },
+        {
+          "title": "Result",
+          "body": "{One line from the case study}"
+        }
+      ],
+      "stat": {
+        "value": "{n}%",
+        "label": "{what improved, in plain words}",
+        "source": "{CLIENT · YEAR}"
+      }
+    },
+    {
+      "template": "S-09",
+      "source": "pitches/templates/one-pager-template.md (first 6 weeks)",
+      "eyebrow": "How we engage",
+      "title": "A first six weeks with us",
+      "steps": [
+        {
+          "label": "Weeks 1-2",
+          "title": "Discovery, access, constraints",
+          "body": "You get a written problem definition."
+        },
+        {
+          "label": "Weeks 3-4",
+          "title": "Build the thin slice",
+          "body": "You get running code in your environment."
+        },
+        {
+          "label": "Weeks 5-6",
+          "title": "Harden, measure, hand over",
+          "body": "You get measured quality and a production path."
+        }
+      ]
+    },
+    {
+      "template": "S-05",
+      "source": "decks.md A-D01 (one concrete next step)",
+      "eyebrow": "Next step",
+      "statement": "A 60-minute working session on one system you want in production."
+    },
+    {
+      "template": "S-12",
+      "source": "brand/boilerplates.md (placeholders)",
+      "tagline": "Tech That Feels Human",
+      "contact_name": "{Name}, {Role}",
+      "contact_line": "{email} · {phone}",
+      "qr_label": "{booking short URL}"
+    }
+  ]
+}

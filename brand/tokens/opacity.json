@@ -1,0 +1,28 @@
+{
+  "$description": "Opacity tokens. Generated from design-tokens.md section 7.",
+  "opacity": {
+    "pattern-hero": {
+      "$type": "number",
+      "$value": 1.0,
+      "status": "approved"
+    },
+    "pattern-ambient": {
+      "$type": "number",
+      "$value": [
+        0.1,
+        0.15
+      ],
+      "status": "approved"
+    },
+    "pattern-on-dark": {
+      "$type": "number",
+      "$value": 0.3,
+      "status": "measured"
+    },
+    "rule": {
+      "$type": "number",
+      "$value": 0.4,
+      "status": "measured"
+    }
+  }
+}

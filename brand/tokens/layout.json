@@ -1,0 +1,40 @@
+{
+  "$description": "Layout and grid tokens. Generated from design-tokens.md sections 5.2 and 9.",
+  "slide": {
+    "width": 1920,
+    "height": 1080,
+    "margin-x": 64,
+    "margin-top": 64,
+    "eyebrow-to-title": 64,
+    "title-to-body": 40,
+    "footer-top": 988,
+    "text-column-max": 840,
+    "visual-column-x": 960,
+    "columns": 12,
+    "gutter": 32,
+    "status": "measured"
+  },
+  "web": {
+    "columns": 12,
+    "max-content-width": 1200,
+    "gutter-desktop": 24,
+    "gutter-mobile": 16,
+    "margin-desktop": 64,
+    "margin-tablet": 32,
+    "margin-mobile": 20,
+    "status": "needs-confirmation",
+    "question": "N-15"
+  },
+  "social": {
+    "width": 1080,
+    "height": 1350,
+    "margin": 72,
+    "status": "repo"
+  },
+  "a4": {
+    "columns": 12,
+    "margin-mm": 20,
+    "gutter-mm": 6,
+    "status": "repo"
+  }
+}

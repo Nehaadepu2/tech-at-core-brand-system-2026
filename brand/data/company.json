@@ -1,0 +1,61 @@
+{
+  "_about": "Single source for company and product facts used by templates and generators (brand/templates/). Humans read the summary in brand/boilerplates.md. Empty string = not known yet; 'status' records how confirmed a value is.",
+  "name": "tech.at.core",
+  "short_name": "t.a.c",
+  "tagline": "Tech that feels human.",
+  "footprint": "Teams in India and Germany",
+  "website": "techatcore.com",
+  "general_email": "",
+  "clients_label": "In delivery today",
+  "clients_line": "Our AI-native product engineering is how we deliver for clients today: enterprise teams in manufacturing and construction, marine, music and media, and precision optics.",
+  "status": {
+    "footprint": "per BTS 2026 brief; confirm",
+    "website": "confirmed by Jay 2026-11-15 (print kit)",
+    "clients_line": "Sectors only, no client names, for consistency (Jay, 2026-11-15); names need written permission in proof/logos.md. AI-native delivery today per Jay, 2026-11-15",
+    "tagline": "2026-12 VIG; canonical casing pending N-27 (VIG also shows 'Tech That Feels Human.' and 'TECH THAT FEELS HUMAN')"
+  },
+  "legal_entities": {
+    "de": {
+      "name": "",
+      "register": "",
+      "vat_id": "",
+      "status": "open (GmbH exists per BTS brief)"
+    },
+    "us": {
+      "name": "",
+      "state": "",
+      "status": "open (legacy deck shows Delaware; verify)"
+    },
+    "in": {
+      "name": "",
+      "status": "open (legacy deck shows India; verify)"
+    }
+  },
+  "web": {
+    "imprint_url": "",
+    "privacy_url": "",
+    "event_url_pattern": ""
+  },
+  "products": {
+    "niha": {
+      "name": "niha",
+      "signed": "niha by tech.at.core",
+      "status": "coming soon",
+      "headline": "Build with AI, on your terms.",
+      "line": "One AI platform with a CLI shaped to your organisation, models you choose and governance built in.",
+      "url": "https://ai-platform.techatcore.com/",
+      "lead": "lekha-manchala",
+      "source": "reference/niha-landing-page.html"
+    }
+  },
+  "seen_in_vig_mockups": {
+    "_about": "Values printed on the 2026-12 VIG application mock-ups (business card, letterhead, social posts). NOT confirmed; never print from here until moved to the confirmed fields above (N-22, N-32).",
+    "general_email": "hello@techatcore.com",
+    "website": "www.techatcore.com",
+    "social_handle": "@tech.at.core",
+    "legal_entity_in": "TechAtCore Pvt. Ltd.",
+    "address_in": "Madhapur, HITECH City, Hyderabad 500081, Telangana, India",
+    "phone_placeholder": "+91 98300 00000 (placeholder in the VIG; never use)",
+    "status": "needs-confirmation"
+  }
+}

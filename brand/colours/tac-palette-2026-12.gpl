@@ -1,0 +1,12 @@
+GIMP Palette
+Name: tech.at.core 2026-12
+Columns: 4
+# Generated from brand/tokens/colors.json. Values [VIG].
+  0 148  60	Forest Green #00943C
+  6  75  50	Pine Green #064B32
+ 78 231 150	Mint Green #4EE796
+233 255 239	Soft Mint #E9FFEF
+255 255 255	Pure White #FFFFFF
+244 241 238	Warm Off-White #F4F1EE
+ 37  37  37	Charcoal #252525
+104 104 104	Graphite Grey #686868

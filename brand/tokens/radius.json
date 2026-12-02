@@ -1,0 +1,53 @@
+{
+  "$description": "Shape tokens. Generated from design-tokens.md section 6.",
+  "radius": {
+    "card": {
+      "$type": "dimension",
+      "$value": "24px",
+      "print": "4mm",
+      "status": "measured"
+    },
+    "frame": {
+      "$type": "dimension",
+      "$value": "16px",
+      "print": "3mm",
+      "status": "measured"
+    },
+    "pill": {
+      "$type": "dimension",
+      "$value": "999px",
+      "status": "measured"
+    },
+    "logo-tile": {
+      "$value": "6.9% of tile width",
+      "status": "measured",
+      "note": "Use the logo files; never redraw."
+    }
+  },
+  "stroke": {
+    "rule-light": {
+      "$type": "dimension",
+      "$value": "2px",
+      "status": "measured"
+    },
+    "rule-dark": {
+      "$type": "dimension",
+      "$value": "1px",
+      "status": "measured"
+    },
+    "pattern": {
+      "$value": "about 0.14% of frame width (2.5-3px at 1920px)",
+      "status": "measured"
+    },
+    "icon": {
+      "$value": "1/16 of icon size",
+      "status": "needs-confirmation",
+      "question": "N-14"
+    }
+  },
+  "effects": {
+    "shadow": "none",
+    "gradient": "none",
+    "status": "repo"
+  }
+}

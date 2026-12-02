@@ -1,0 +1,28 @@
+{
+  "$description": "Icon tokens. Generated from design-tokens.md sections 6 and brand/elements/iconography/iconography.md.",
+  "grid-px": 16,
+  "grid-status": "approved",
+  "style": "outline",
+  "caps": "round",
+  "joins": "round",
+  "style-status": "approved",
+  "stroke": "1/16 of icon size",
+  "stroke-status": "needs-confirmation",
+  "question": "N-14",
+  "sizes-px": [
+    16,
+    20,
+    24,
+    32,
+    48
+  ],
+  "sizes-status": "repo",
+  "color": {
+    "on-light": "{color.charcoal}",
+    "on-soft-mint": "{color.charcoal}",
+    "on-forest-green": "{color.pure-white}",
+    "on-pine-green": "{color.pure-white}"
+  },
+  "library": "none approved (N-16); interim Lucide per D-M4",
+  "library-status": "needs-confirmation"
+}

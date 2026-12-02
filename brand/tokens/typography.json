@@ -1,0 +1,333 @@
+{
+  "$description": "t.a.c typography tokens. Generated from design-tokens.md section 4. Do not edit.",
+  "font": {
+    "display": {
+      "$type": "fontFamily",
+      "$value": [
+        "Geist",
+        "Inter",
+        "Helvetica Neue",
+        "Arial",
+        "sans-serif"
+      ],
+      "status": "approved",
+      "role": "Primary typeface"
+    },
+    "body": {
+      "$type": "fontFamily",
+      "$value": [
+        "Manrope",
+        "Inter",
+        "Helvetica Neue",
+        "Arial",
+        "sans-serif"
+      ],
+      "status": "approved",
+      "role": "Secondary typeface"
+    },
+    "mono": {
+      "$type": "fontFamily",
+      "$value": [
+        "Geist Mono",
+        "JetBrains Mono",
+        "Menlo",
+        "monospace"
+      ],
+      "status": "repo"
+    }
+  },
+  "weight": {
+    "x-light": {
+      "$type": "fontWeight",
+      "$value": 200,
+      "status": "needs-confirmation",
+      "question": "N-10"
+    },
+    "light": {
+      "$type": "fontWeight",
+      "$value": 300,
+      "status": "approved"
+    },
+    "regular": {
+      "$type": "fontWeight",
+      "$value": 400,
+      "status": "approved"
+    },
+    "medium": {
+      "$type": "fontWeight",
+      "$value": 500,
+      "status": "approved"
+    },
+    "semibold": {
+      "$type": "fontWeight",
+      "$value": 600,
+      "status": "repo",
+      "question": "N-11"
+    },
+    "bold": {
+      "$type": "fontWeight",
+      "$value": 700,
+      "status": "approved"
+    },
+    "extrabold": {
+      "$type": "fontWeight",
+      "$value": 800,
+      "status": "approved"
+    }
+  },
+  "scale": {
+    "display": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.display}",
+        "fontSize": "120px",
+        "lineHeight": "120px",
+        "fontWeight": 800
+      },
+      "role": "Display / Hero",
+      "status": "approved"
+    },
+    "h1": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.display}",
+        "fontSize": "72px",
+        "lineHeight": "72px",
+        "fontWeight": 800
+      },
+      "role": "H1, page title",
+      "status": "approved"
+    },
+    "h2": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.display}",
+        "fontSize": "54px",
+        "lineHeight": "54px",
+        "fontWeight": 700
+      },
+      "role": "H2, section title",
+      "status": "approved"
+    },
+    "h3": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.display}",
+        "fontSize": "32px",
+        "lineHeight": "32px",
+        "fontWeight": 700
+      },
+      "role": "H3, subsection",
+      "status": "approved"
+    },
+    "h4": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.display}",
+        "fontSize": "24px",
+        "lineHeight": "24px",
+        "fontWeight": 700
+      },
+      "role": "H4, component title",
+      "status": "approved"
+    },
+    "h5": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.display}",
+        "fontSize": "20px",
+        "lineHeight": "20px",
+        "fontWeight": 700
+      },
+      "role": "H5, card heading",
+      "status": "approved"
+    },
+    "body-lg": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.body}",
+        "fontSize": "20px",
+        "lineHeight": "27px",
+        "fontWeight": 400
+      },
+      "role": "Body Large",
+      "status": "approved"
+    },
+    "body": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.body}",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "fontWeight": 400
+      },
+      "role": "Body Regular",
+      "status": "approved"
+    },
+    "body-sm": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.body}",
+        "fontSize": "14px",
+        "lineHeight": "21px",
+        "fontWeight": 400
+      },
+      "role": "Body Small",
+      "status": "approved"
+    }
+  },
+  "supporting": {
+    "eyebrow": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.display}",
+        "fontSize": "16px",
+        "lineHeight": "20px",
+        "fontWeight": 600,
+        "letterSpacing": "0.04em",
+        "textTransform": "uppercase"
+      },
+      "status": "repo",
+      "question": "N-11"
+    },
+    "caption": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.body}",
+        "fontSize": "14px",
+        "lineHeight": "20px",
+        "fontWeight": 400
+      },
+      "status": "repo",
+      "question": "N-11"
+    },
+    "label": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.display}",
+        "fontSize": "14px",
+        "lineHeight": "18px",
+        "fontWeight": 600
+      },
+      "status": "repo",
+      "question": "N-11"
+    },
+    "button": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.body}",
+        "fontSize": "16px",
+        "lineHeight": "20px",
+        "fontWeight": 500
+      },
+      "status": "measured",
+      "question": "N-11"
+    },
+    "footer": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.body}",
+        "fontSize": "20px",
+        "lineHeight": "24px",
+        "fontWeight": 400
+      },
+      "status": "measured"
+    }
+  },
+  "slide": {
+    "mega": {
+      "fontFamily": "{font.display}",
+      "fontSize": "200px",
+      "lineHeight": "180px",
+      "fontWeight": 800,
+      "status": "measured"
+    },
+    "section-number": {
+      "fontFamily": "{font.display}",
+      "fontSize": "300px",
+      "lineHeight": "300px",
+      "fontWeight": 800,
+      "status": "measured"
+    },
+    "h1": {
+      "fontFamily": "{font.display}",
+      "fontSize": "72px",
+      "lineHeight": "72px",
+      "fontWeight": 800,
+      "status": "measured"
+    },
+    "h2": {
+      "fontFamily": "{font.display}",
+      "fontSize": "54px",
+      "lineHeight": "54px",
+      "fontWeight": 700,
+      "status": "measured"
+    },
+    "h3": {
+      "fontFamily": "{font.display}",
+      "fontSize": "44px",
+      "lineHeight": "48px",
+      "fontWeight": 700,
+      "status": "measured"
+    },
+    "h4": {
+      "fontFamily": "{font.display}",
+      "fontSize": "36px",
+      "lineHeight": "40px",
+      "fontWeight": 700,
+      "status": "measured"
+    },
+    "subhead": {
+      "fontFamily": "{font.display}",
+      "fontSize": "24px",
+      "lineHeight": "32px",
+      "fontWeight": 700,
+      "status": "measured"
+    },
+    "body": {
+      "fontFamily": "{font.body}",
+      "fontSize": "24px",
+      "lineHeight": "36px",
+      "fontWeight": 400,
+      "status": "measured"
+    },
+    "body-sm": {
+      "fontFamily": "{font.body}",
+      "fontSize": "20px",
+      "lineHeight": "30px",
+      "fontWeight": 400,
+      "status": "measured"
+    },
+    "eyebrow": {
+      "fontFamily": "{font.display}",
+      "fontSize": "16px",
+      "lineHeight": "20px",
+      "fontWeight": 600,
+      "status": "measured"
+    },
+    "footer": {
+      "fontFamily": "{font.body}",
+      "fontSize": "20px",
+      "lineHeight": "24px",
+      "fontWeight": 400,
+      "status": "measured"
+    },
+    "min-text-px": 20
+  },
+  "print": {
+    "body-min-pt": 8.5,
+    "absolute-min-pt": 6.5,
+    "light-weight-min-pt": 14,
+    "status": "repo"
+  },
+  "social": {
+    "display-px": [
+      96,
+      120
+    ],
+    "h1-px": 64,
+    "body-px": 32,
+    "label-min-px": 28,
+    "status": "repo"
+  }
+}

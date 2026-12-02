@@ -1,0 +1,38 @@
+{
+  "_about": "Single source for people who appear on buyer-facing material (cards, booklets, one-pagers, signatures). Key = slug (firstname-lastname). Names are written first name first. 'display_name' is optional and only needed if the printed name differs from 'first_name last_name'. Empty string = not known yet. To add a person: add an entry here, then add the slug to an event's 'attendees'.",
+  "people": {
+    "jay": {
+      "first_name": "Jayasagar",
+      "last_name": "Jagirapu",
+      "role": "CEO",
+      "email": "jay@techatcore.com",
+      "phone": "",
+      "whatsapp": false,
+      "linkedin": "",
+      "booking_url": "",
+      "headshot": ""
+    },
+    "sanjana-mudiganti": {
+      "first_name": "Sanjana",
+      "last_name": "Mudiganti",
+      "role": "Chief of Staff",
+      "email": "sanjana.mudiganti@techatcore.com",
+      "phone": "+91 83094 36198",
+      "whatsapp": true,
+      "linkedin": "https://www.linkedin.com/in/sanjana-mudiganti",
+      "booking_url": "",
+      "headshot": ""
+    },
+    "lekha-manchala": {
+      "first_name": "Lekha",
+      "last_name": "Manchala",
+      "role": "Head of Product & Innovation",
+      "email": "lekha@techatcore.com",
+      "phone": "+91 91218 65228",
+      "whatsapp": true,
+      "linkedin": "https://www.linkedin.com/in/manchala-lekha",
+      "booking_url": "",
+      "headshot": ""
+    }
+  }
+}
